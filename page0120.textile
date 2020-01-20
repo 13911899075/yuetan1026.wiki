@@ -1,1 +1,3 @@
 salary day
+
+today is a sunny day
